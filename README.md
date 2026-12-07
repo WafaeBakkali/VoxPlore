@@ -225,6 +225,9 @@ eval/                        Evaluation script, requests and test frames
 docs/                        Technical note and architecture diagram
 prewarm_scenes.py            Optional: prepares scenes in advance for SCENE_LIBRARY=on
 ```
+## Acknowledgments
+
+Thanks to Fabian Schenker for the earlier collaboration that inspired this project.
 
 ## License
 
